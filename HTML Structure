@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Garcia - Personal Bio</title>
+</head>
+
+<body>
+
+    <h1>Welcome to My Personal Bio Page</h1>
+
+    <section>
+        <h2>About Me</h2>
+
+        <img src="file:///C:/Users/monke/Documents/DIG%202019/diego.jpg" alt="Photo of Diego Garcia" width="250">
+
+        <p>
+            Hello! My name is Diego Garcia. I am currently studying Digital Media
+            and enjoy learning about web development, programming, and creating
+            interactive websites. I enjoy combining creativity with technology
+            to build engaging digital experiences.
+        </p>
+
+        <p>
+            Outside of school, I enjoy playing video games, creating digital art,
+            working with computers, and spending time with my family and pets.
+            My goal is to become a web developer and continue improving my skills
+            in HTML, CSS, JavaScript, and other modern web technologies.
+        </p>
+    </section>
+
+    <section>
+        <h2>My Interests</h2>
+
+        <ul>
+            <li>Web Development</li>
+            <li>Programming</li>
+            <li>Digital Art</li>
+            <li>Video Games</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>My Goals</h2>
+
+        <p>
+            I want to build responsive, user-friendly websites that provide a
+            great experience for users. As I continue learning, I hope to
+            expand my knowledge of front-end and back-end development and
+            eventually work as a professional web developer.
+        </p>
+    </section>
+
+    <section>
+        <h2>Useful Link</h2>
+
+        <p>
+            One of my favorite websites for learning web development is
+            <a href="https://www.w3schools.com" target="_blank">
+                W3Schools
+            </a>.
+            It provides tutorials and examples that help me practice HTML, CSS,
+            JavaScript, and other web technologies.
+        </p>
+    </section>
+
+</body>
+
+</html>
